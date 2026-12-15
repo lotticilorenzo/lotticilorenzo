@@ -1,60 +1,32 @@
-<p align="center">
-  <img src="./assets/banner.png" alt="Lorenzo Lottici — Creative Developer & Automation Architect" width="100%" />
-</p>
+![Progetto, sviluppo e racconto l’AI.](assets/banner.png)
 
-<div align="center">
+# Lorenzo Lottici
 
-# LORENZO LOTTICI
-### CREATIVE DEVELOPER & AUTOMATION ARCHITECT
+**Sviluppatore e divulgatore AI** · Parma, Italia
 
-**Rejecting the ordinary. Building 3D web architectures and deterministic autonomous systems.**
+Aiuto persone e aziende a comprendere, utilizzare e integrare l’AI.
 
-[`Portfolio`](https://lorenzolottici.it) &nbsp;·&nbsp; [`LinkedIn`](https://www.linkedin.com/in/lorenzo-lottici/) &nbsp;·&nbsp; [`Behance`](https://www.behance.net/lorenzolottici) &nbsp;·&nbsp; [`Instagram`](https://www.instagram.com/lorenzolottici.ai/)
+Vengo dallo sviluppo web e dalle esperienze 3D nel browser. Oggi progetto agenti AI e automazioni per aziende e tengo workshop pratici. Nei miei tutorial mostro come ricostruire un processo, quali passaggi automatizzare e come controllare il risultato.
 
-</div>
+[YouTube](https://www.youtube.com/@LorenzoLottici) · [LinkedIn](https://www.linkedin.com/in/lorenzo-lottici/) · [Sito](https://lorenzolottici.it/) · [Instagram](https://www.instagram.com/lorenzolottici.ai/) · [X](https://x.com/LorenzoLottici_)
 
----
+## Come affronto un progetto
 
-### 01 // CORE PHILOSOPHY
+Se un team perde tempo a cercare risposte nei manuali, parto dalle domande che riceve più spesso. Per ognuna individuo il documento di riferimento e la risposta attesa.
 
-> *"Non costruisco per chi cerca una presenza qualunque. Costruisco per chi rifiuta di sembrare ordinario."*
+Poi verifico tre casi. L’assistente sa indicare il passaggio giusto? Si accorge quando due procedure si contraddicono? Se la risposta manca, sa dirlo e chiedere una verifica?
 
-I operate where radical visual aesthetics meet deterministic logic. Rejecting commercial builders, pre-packaged themes, and cookie-cutter templates in favor of proprietary code, spatial WebGL experiences, and autonomous pipelines.
+È il tipo di test che porto anche in formazione.
 
----
+## Strumenti e tecnologie
 
-### 02 // TECHNICAL CAPABILITIES
+| Ambito | Cosa uso |
+| --- | --- |
+| AI e automazioni | Integrazione di modelli linguistici, recupero di documenti, n8n, webhook |
+| Dati | Supabase, PostgreSQL, Row Level Security |
+| Applicazioni web | Next.js, React, Tailwind CSS |
+| Grafica interattiva | Three.js, React Three Fiber, GLSL |
 
-```yaml
-CREATIVE_DEV:
-  framework:     Next.js (App Router, React 19)
-  3d_graphics:   Three.js, React Three Fiber, GLSL Shaders
-  motion:        Framer Motion, Lenis Smooth Scroll
-  styling:       Tailwind CSS, Variable Fonts, High-DPR Optimization
+## Lavoriamo insieme
 
-AUTONOMOUS_SYSTEMS:
-  agentic_ai:    Autonomous AI Agents, Context Retrieval, LLM Integration
-  automation:    n8n, Webhooks, Deterministic Data Pipelines
-  backend_db:    Supabase (PostgreSQL, Row-Level Security, Realtime)
-  architecture:  Zero Friction, Zero Copy-Paste, Zero Human Error
-```
-
----
-
-### 03 // ARCHITECTURAL DIRECTIVES
-
-- **Proprietary Code Only:** No page builders, extreme performance, fluid transitions and uncompromised identity.
-- **Physical Digital Presence:** Obsidian darkness (`#070707`), ivory typography (`#F0EDE8`), horizon amber (`#D8B48C`).
-- **Self-Driving Workflows:** Data flows autonomously between systems, replacing manual friction with deterministic reliability.
-
----
-
-<div align="center">
-
-```
-METTO ORDINE NEL CAOS.
-```
-
-**[lorenzolottici.it ↗](https://lorenzolottici.it)**
-
-</div>
+Per un workshop o un progetto di integrazione AI, [scrivimi su LinkedIn](https://www.linkedin.com/in/lorenzo-lottici/) e raccontami quale attività vorresti semplificare.
